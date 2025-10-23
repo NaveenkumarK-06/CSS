@@ -1,5 +1,4 @@
 .container{
-    border: 2px solid rgb(5, 74, 222);
     display: grid;
     gap: 5px;
     grid-template-columns: 1fr 4fr;
